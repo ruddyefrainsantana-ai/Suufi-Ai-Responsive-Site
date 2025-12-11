@@ -1,0 +1,59 @@
+{
+  "entries": [
+    {
+      "title": "Neural boolean simplification cuts gates by 41%",
+      "summary": "Transformer-guided Karnaugh projections reduce redundant gates in safety-critical controllers.",
+      "metrics": "Gate Δ -41% · Depth Δ -13%",
+      "details": "Validated on EPFL benchmarks with symbolic equivalence checks.",
+      "tags": ["logic", "eda"],
+      "sources": ["arxiv", "semantic"]
+    },
+    {
+      "title": "Cross-cultural sentiment embeddings",
+      "summary": "Mental-health language analysis across Spanish, English, and Tagalog corpora.",
+      "metrics": "Recall +18% vs baseline",
+      "details": "Persona-aware embeddings tuned with clinical oversight.",
+      "tags": ["nlp", "mental-health"],
+      "sources": ["pubmed", "internal"]
+    },
+    {
+      "title": "Cooperation optimizer",
+      "summary": "AI facilitation primitives that nudge teams toward productive consensus.",
+      "metrics": "Alignment +22%",
+      "details": "Slack + Calendar + Paper Writer workflow automation.",
+      "tags": ["cooperation"],
+      "sources": ["internal"]
+    }
+  ],
+  "team": [
+    {
+      "name": "Ruddy E. Santana",
+      "role": "Founder & Lead Researcher",
+      "focus": "AI-assisted EDA, doctoral-level logic research",
+      "affiliation": "Fordham University MBA · MST"
+    },
+    {
+      "name": "Dr. Meera Patel",
+      "role": "Advisor — Clinical NLP",
+      "focus": "Mental-health language moderation",
+      "affiliation": "Columbia Psychiatry"
+    },
+    {
+      "name": "Jonas Li",
+      "role": "Lead Systems Engineer",
+      "focus": "WebAssembly + secure exports",
+      "affiliation": "ex-IBM Systems"
+    },
+    {
+      "name": "Amelia N.",
+      "role": "Research Program Manager",
+      "focus": "Grant strategy + investor relations",
+      "affiliation": "MIT Media Lab"
+    }
+  ],
+  "sources": [
+    { "id": "s1", "title": "Santana 2024 · Logic Copilot", "link": "https://arxiv.org/abs/2403.04123" },
+    { "id": "s2", "title": "Patel 2023 · Cultural Sentiment", "link": "https://pubmed.ncbi.nlm.nih.gov/37373737" },
+    { "id": "s3", "title": "Li 2025 · WASM Netlists", "link": "https://semantic-scholar.org/paper/wasm-netlists" }
+  ]
+}
