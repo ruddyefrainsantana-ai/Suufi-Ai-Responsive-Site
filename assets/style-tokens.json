@@ -1,0 +1,28 @@
+{
+  "colors": {
+    "primary": "#0B2545",
+    "secondary": "#FF6B35",
+    "cta": "#00B3A6",
+    "body": "#222222",
+    "background": "#F6F7F9",
+    "success": "#1F9D89",
+    "error": "#E24B3A"
+  },
+  "fonts": {
+    "heading": "Inter, Helvetica, sans-serif",
+    "body": "Roboto, system-ui, sans-serif",
+    "mono": "Menlo, SFMono-Regular, monospace"
+  },
+  "spacing": {
+    "base": 16,
+    "gutter": 8,
+    "xl": 48
+  },
+  "shadows": {
+    "card": "0 20px 60px rgba(5, 12, 24, 0.45)"
+  },
+  "radii": {
+    "card": 20,
+    "pill": 999
+  }
+}
