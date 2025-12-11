@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Suufi AI • Responsive Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="#hero">
+          <img src="assets/logo.svg" alt="Suufi AI logo" />
+          <span>Suufi AI</span>
+        </a>
+        <nav>
+          <a href="#features">Features</a>
+          <a href="#insights">Insights</a>
+          <a href="#testimonials">Stories</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="btn btn-outline" data-scroll="#contact">
+          Book demo
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Adaptive intelligence platform</p>
+            <h1>Design journeys with Suufi AI.</h1>
+            <p class="lede">
+              A lightweight orchestration layer that makes every digital touch
+              point feel bespoke—powered by real-time learning loops.
+            </p>
+            <div class="cta-row">
+              <button class="btn btn-primary" data-scroll="#features">
+                Discover toolkit
+              </button>
+              <button class="btn btn-ghost" data-scroll="#insights">
+                View insights
+              </button>
+            </div>
+            <div class="hero-metrics">
+              <div>
+                <span class="metric">+43%</span>
+                <p>Conversion lift</p>
+              </div>
+              <div>
+                <span class="metric">12ms</span>
+                <p>Inference latency</p>
+              </div>
+              <div>
+                <span class="metric">6 regions</span>
+                <p>Edge deployed</p>
+              </div>
+            </div>
+          </div>
+          <div class="hero-panel" role="presentation">
+            <div class="panel-card">
+              <div class="panel-header">
+                <h3>Experience pulse</h3>
+                <span class="status-pill">live</span>
+              </div>
+              <ul class="pulse-list">
+                <li>
+                  <span>Intent clusters</span>
+                  <strong>12 active</strong>
+                </li>
+                <li>
+                  <span>Confidence</span>
+                  <strong>96%</strong>
+                </li>
+                <li>
+                  <span>Journey variants</span>
+                  <strong>48</strong>
+                </li>
+                <li>
+                  <span>Learning loop</span>
+                  <strong>12 min</strong>
+                </li>
+              </ul>
+            </div>
+            <div class="panel-card secondary">
+              <h4>Realtime heat-map</h4>
+              <div class="heatmap">
+                <span style="--v: 0.2"></span>
+                <span style="--v: 0.5"></span>
+                <span style="--v: 0.8"></span>
+                <span style="--v: 0.65"></span>
+                <span style="--v: 0.3"></span>
+                <span style="--v: 0.9"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Product layers</p>
+            <h2>Everything you need to choreograph adaptive UX.</h2>
+          </div>
+          <div class="cards-grid">
+            <article class="card">
+              <h3>Sensory mesh</h3>
+              <p>
+                Ingest telemetry from any surface and normalize behavior signals
+                into a unified intent model.
+              </p>
+              <ul>
+                <li>SDKs for web, mobile, voice</li>
+                <li>Schema-less event capture</li>
+                <li>Privacy-first enrichment</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Orchestration studio</h3>
+              <p>
+                Drag-and-drop automation for crafting branching journeys with
+                safeguards and human review.
+              </p>
+              <ul>
+                <li>Policy-aware automation</li>
+                <li>Testing sandboxes</li>
+                <li>Versioned deployments</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Edge inference</h3>
+              <p>
+                Deliver sub-20ms personalization via regional workers and smart
+                caching primitives.
+              </p>
+              <ul>
+                <li>Multi-region workers</li>
+                <li>Adaptive caching</li>
+                <li>Observability hooks</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="insights" class="section section-dark">
+        <div class="container insights-grid">
+          <div>
+            <p class="eyebrow">Live intelligence</p>
+            <h2>Explainability baked in.</h2>
+            <p>
+              Every prediction ships with transparency data so product teams can
+              understand why a journey adapted and how to re-run scenarios.
+            </p>
+            <div class="insight-metric">
+              <span>Counterfactuals</span>
+              <strong>4.2k / hr</strong>
+            </div>
+            <div class="insight-metric">
+              <span>Guardrail breach rate</span>
+              <strong>0.4%</strong>
+            </div>
+          </div>
+          <div class="insight-panel">
+            <h4>Top catalysts</h4>
+            <ol>
+              <li>
+                <span>Session velocity</span>
+                <strong>34%</strong>
+              </li>
+              <li>
+                <span>Micro-interaction depth</span>
+                <strong>29%</strong>
+              </li>
+              <li>
+                <span>Voice sentiment</span>
+                <strong>21%</strong>
+              </li>
+              <li>
+                <span>Latency delta</span>
+                <strong>16%</strong>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section">
+        <div class="container section-head">
+          <p class="eyebrow">Customer stories</p>
+          <h2>Teams build faster with Suufi.</h2>
+        </div>
+        <div class="container testimonials">
+          <figure>
+            <blockquote>
+              “Suufi gives us a safe autopilot. We can experiment with bold UX
+              ideas knowing the guardrails won’t let us drift.”
+            </blockquote>
+            <figcaption>— Anaya Gomez, Flowset</figcaption>
+          </figure>
+          <figure>
+            <blockquote>
+              “Nothing else lets us go from raw telemetry to personalized
+              surfaces in hours, not weeks.”
+            </blockquote>
+            <figcaption>— Riley Chen, Stratus Labs</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-accent">
+        <div class="container contact-grid">
+          <div>
+            <p class="eyebrow">Start now</p>
+            <h2>Bring Suufi AI to your stack.</h2>
+            <p>
+              Tell us about your current experience challenges and we’ll spin up
+              a guided pilot in under two weeks.
+            </p>
+          </div>
+          <form class="contact-form">
+            <label>
+              Company
+              <input type="text" name="company" placeholder="Acme Labs" />
+            </label>
+            <label>
+              Work email
+              <input type="email" name="email" placeholder="you@acme.com" />
+            </label>
+            <label>
+              Priority focus
+              <select name="focus">
+                <option>Activation</option>
+                <option>Retention</option>
+                <option>Support</option>
+              </select>
+            </label>
+            <label>
+              Notes
+              <textarea
+                name="notes"
+                rows="3"
+                placeholder="What would you like to co-build?"
+              ></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">
+              Request blueprint
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>Suufi AI</strong>
+          <p>Experience intelligence for adaptive brands.</p>
+        </div>
+        <div>
+          <a href="mailto:hello@suufi.ai">hello@suufi.ai</a>
+          <a href="#">Security</a>
+          <a href="#">Status</a>
+        </div>
+        <div>
+          <span>© <span id="year"></span> Suufi Labs</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="scripts/main.js" type="module"></script>
+  </body>
+</html>
